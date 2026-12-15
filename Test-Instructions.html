@@ -1,54 +1,144 @@
-HomeVault basic test checklist
-1) Install & launch
-•	Install from the test link in Play Store.
-•	Open app.
-•	Expected: app opens without crash.
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeVault Basic Test Checklist</title>
+  <style>
+    body {
+      max-width: 760px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      color: #24292f;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
 
-2) Core item flow
-•	Add a new item.
-•	Edit the item.
-•	Delete the item.
-•	Expected: all actions save correctly.
+    h1, h2 {
+      line-height: 1.25;
+    }
 
-3) Warranty & reminders
-•	Add item with warranty date/reminder.
-•	Reopen app and confirm reminder settings stayed saved.
-•	Expected: warranty/reminder data persists.
+    section {
+      margin: 1.5rem 0;
+    }
 
-4) Attachments
-•	Try adding item photo.
-•	Try attaching receipt/warranty file.
-•	Open attached file from item details.
-•	Expected: attachments can be added/opened.
+    li {
+      margin: 0.35rem 0;
+    }
 
-5) Free-tier behavior
-•	On free account, verify premium-only actions are clearly locked.
-•	Confirm free features remain usable.
-•	Expected: lock messaging is clear; free flow works.
+    .expected {
+      margin: 0.75rem 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>HomeVault Basic Test Checklist</h1>
 
-6) Premium behavior (if premium account)
-•	Tap Upgrade / check premium status.
-•	Verify premium features are enabled.
-•	If needed, reinstall and test restore.
-•	Expected: premium stays active and restores.
+    <ol>
+      <li>
+        <section>
+          <h2>Install &amp; launch</h2>
+          <ul>
+            <li>Install from the test link in Play Store.</li>
+            <li>Open app.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> app opens without crash.</p>
+        </section>
+      </li>
+      <li>
+        <section>
+          <h2>Core item flow</h2>
+          <ul>
+            <li>Add a new item.</li>
+            <li>Edit the item.</li>
+            <li>Delete the item.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> all actions save correctly.</p>
+        </section>
+      </li>
+      <li>
+        <section>
+          <h2>Warranty &amp; reminders</h2>
+          <ul>
+            <li>Add item with warranty date/reminder.</li>
+            <li>Reopen app and confirm reminder settings stayed saved.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> warranty/reminder data persists.</p>
+        </section>
+      </li>
+      <li>
+        <section>
+          <h2>Attachments</h2>
+          <ul>
+            <li>Try adding item photo.</li>
+            <li>Try attaching receipt/warranty file.</li>
+            <li>Open attached file from item details.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> attachments can be added/opened.</p>
+        </section>
+      </li>
+      <li>
+        <section>
+          <h2>Free-tier behavior</h2>
+          <ul>
+            <li>On free account, verify premium-only actions are clearly locked.</li>
+            <li>Confirm free features remain usable.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> lock messaging is clear; free flow works.</p>
+        </section>
+      </li>
+      <li>
+        <section>
+          <h2>Premium behavior (if premium account)</h2>
+          <ul>
+            <li>Tap Upgrade / check premium status.</li>
+            <li>Verify premium features are enabled.</li>
+            <li>If needed, reinstall and test restore.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> premium stays active and restores.</p>
+        </section>
+      </li>
+      <li>
+        <section>
+          <h2>Backup &amp; restore</h2>
+          <ul>
+            <li>Create backup/export.</li>
+            <li>Restore backup.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> restore completes and data is usable.</p>
+        </section>
+      </li>
+      <li>
+        <section>
+          <h2>PDF report</h2>
+          <ul>
+            <li>Generate report.</li>
+            <li>Open/share the PDF.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> report is created successfully.</p>
+        </section>
+      </li>
+      <li>
+        <section>
+          <h2>General quality</h2>
+          <ul>
+            <li>Navigate all main pages.</li>
+            <li>Rotate screen, background/foreground app.</li>
+          </ul>
+          <p class="expected"><strong>Expected:</strong> no crashes/freezes, UI stays usable.</p>
+        </section>
+      </li>
+    </ol>
 
-7) Backup & restore
-•	Create backup/export.
-•	Restore backup.
-•	Expected: restore completes and data is usable.
-
-8) PDF report
-•	Generate report.
-•	Open/share the PDF.
-•	Expected: report is created successfully.
-
-9) General quality
-•	Navigate all main pages.
-•	Rotate screen, background/foreground app.
-•	Expected: no crashes/freezes, UI stays usable.
- 
-What testers should send back
-•	Device model + Android version
-•	App version
-•	Pass/Fail for each section above
-•	Any issue: steps + screenshot/video + exact error text
+    <section>
+      <h2>What testers should send back</h2>
+      <ul>
+        <li>Device model + Android version</li>
+        <li>App version</li>
+        <li>Pass/Fail for each section above</li>
+        <li>Any issue: steps + screenshot/video + exact error text</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
